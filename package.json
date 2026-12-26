@@ -1,0 +1,8 @@
+{
+  "name": "tumble-ai",
+  "version": "0.4.0",
+  "private": true,
+  "description": "Tumble AI web app with secure OpenAI backend",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=18"}
+}
